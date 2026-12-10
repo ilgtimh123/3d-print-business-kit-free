@@ -4,6 +4,8 @@ Công cụ tính giá thành và báo giá in 3D FDM, dành cho xưởng nhỏ t
 
 **[Tải bản miễn phí v1.0.0-beta (ZIP)](https://github.com/ilgtimh123/3d-print-business-kit-free/releases/download/v1.0.0-beta/3d-print-business-kit-free-v1.zip)** · [Release notes](https://github.com/ilgtimh123/3d-print-business-kit-free/releases/tag/v1.0.0-beta)
 
+**[Dùng trực tuyến (beta)](https://income.dichvusinhvien.id.vn/print3d.html)** · [Trang chủ Business Kit](https://income.dichvusinhvien.id.vn/). Nếu website gián đoạn, dùng bản ZIP offline bên dưới. Chưa nhận thanh toán.
+
 ## Sử dụng
 
 1. Tải và giải nén ZIP.
